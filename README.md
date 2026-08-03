@@ -28,8 +28,3 @@ Most of my time goes into my project [T-Core32](https://github.com/turansoylu/T-
 ![ModelSim](https://img.shields.io/badge/ModelSim-005F9E?style=flat-square&logo=intel&logoColor=white)
 
 ---
-
-### 📊 stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=turansoylu&layout=compact&theme=dark&hide=html,css" alt="Top Languages" />
-</p>
